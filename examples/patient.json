@@ -1,0 +1,26 @@
+{
+  "resourceType": "Patient",
+  "identifier": [
+    {
+      "system": "https://example.org/mrn",
+      "value": "MRN-1001"
+    }
+  ],
+  "active": true,
+  "name": [
+    {
+      "use": "official",
+      "family": "Sharma",
+      "given": ["Asha"]
+    }
+  ],
+  "telecom": [
+    {
+      "system": "phone",
+      "value": "+1-555-0100",
+      "use": "mobile"
+    }
+  ],
+  "gender": "female",
+  "birthDate": "1990-04-12"
+}

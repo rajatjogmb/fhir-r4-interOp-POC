@@ -1,0 +1,23 @@
+{
+  "resourceType": "MedicationRequest",
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "860975",
+        "display": "Metformin 500 MG Oral Tablet"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/REPLACE_WITH_PATIENT_ID"
+  },
+  "authoredOn": "2026-06-19",
+  "dosageInstruction": [
+    {
+      "text": "Take one tablet twice daily with meals."
+    }
+  ]
+}
